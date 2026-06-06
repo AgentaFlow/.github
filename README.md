@@ -1,0 +1,1 @@
+[![Board Status](https://dev.azure.com/agentaflow/8b202c8f-b580-4d49-9c3a-89dae6e318c2/2cd387e7-b2ee-440d-8554-12de9329585e/_apis/work/boardbadge/9d8c4cba-d770-4dd1-920e-1c1a91baa3f2)](https://dev.azure.com/agentaflow/8b202c8f-b580-4d49-9c3a-89dae6e318c2/_boards/board/t/2cd387e7-b2ee-440d-8554-12de9329585e/Microsoft.RequirementCategory)
